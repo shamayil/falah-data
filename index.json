@@ -1,0 +1,32 @@
+{
+ "files": {
+  "acju.json": {
+   "v": 1,
+   "sha": "b71cc7125275020aacc47fa1e377711de72b3b8a3ec78cfc21fd6eab42886827",
+   "size": 153412,
+   "title": "Sri Lanka timetable",
+   "note": ""
+  },
+  "qatar.json": {
+   "v": 1,
+   "sha": "a7a017aed8b648d538a9291bca210ebea242f252f3752f419b8548f55391d810",
+   "size": 29931,
+   "title": "Qatar timetable",
+   "note": ""
+  },
+  "duas.json": {
+   "v": 1,
+   "sha": "20b455cadeef0cfc85f2921d796617ebcad715c64bdf95c1b2c77e574592257b",
+   "size": 11159,
+   "title": "Dua list",
+   "note": ""
+  },
+  "guides.json": {
+   "v": 1,
+   "sha": "123a3498ddd2de968513c97ed80b8e0dfe8d0fe54c24b65c281a1849ef88a105",
+   "size": 7950,
+   "title": "Umrah, janazah and kids guides",
+   "note": ""
+  }
+ }
+}
