@@ -1,0 +1,367 @@
+{
+ "umrah": {
+  "steps": [
+   {
+    "name": "Ihram",
+    "parts": [
+     {
+      "k": "ticks",
+      "l": [
+       "Wash, and put on the ihram clothes",
+       "Do it before you pass the miqat",
+       "Make the intention for Umrah: Labbayk Allahumma Umrah",
+       "Keep saying the talbiyah until tawaf"
+      ]
+     },
+     {
+      "k": "dua",
+      "id": "441",
+      "over": "The talbiyah"
+     },
+     {
+      "k": "text",
+      "x": "In ihram: no perfume, no cutting hair or nails, no marital relations. Men do not wear stitched clothes or cover the head. Women keep normal modest clothes, without face veil or gloves."
+     }
+    ]
+   },
+   {
+    "name": "Tawaf",
+    "parts": [
+     {
+      "k": "dua",
+      "id": "443",
+      "over": "When you see the Kaaba"
+     },
+     {
+      "k": "ticks",
+      "l": [
+       "Have wudu",
+       "Men uncover the right shoulder",
+       "Start at the Black Stone, with the Kaaba on your left"
+      ]
+     },
+     {
+      "k": "count",
+      "key": "t",
+      "next": [
+       "Round {n} is next"
+      ],
+      "done": "Tawaf is done"
+     },
+     {
+      "k": "dua",
+      "id": "446",
+      "over": "Between the Yemeni corner and the Black Stone"
+     },
+     {
+      "k": "text",
+      "x": "There is no fixed dua for each round. Ask Allah for anything, in your own language."
+     }
+    ]
+   },
+   {
+    "name": "2 rak'ahs",
+    "parts": [
+     {
+      "k": "ticks",
+      "l": [
+       "Men cover both shoulders again",
+       "Pray 2 rak'ahs behind Maqam Ibrahim, or anywhere in the mosque if it is crowded",
+       "Drink Zamzam"
+      ]
+     },
+     {
+      "k": "dua",
+      "id": "447",
+      "over": "Drinking Zamzam"
+     }
+    ]
+   },
+   {
+    "name": "Sa'i",
+    "parts": [
+     {
+      "k": "full",
+      "over": "Face the Kaaba",
+      "title": "On Safa and on Marwah, three times",
+      "a": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ",
+      "tl": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu, wa huwa 'ala kulli shay'in qadir. La ilaha illallahu wahdah, anjaza wa'dah, wa nasara 'abdah, wa hazamal-ahzaba wahdah",
+      "en": "None has the right to be worshipped but Allah alone, with no partner. His is the kingdom and His is the praise, and He is able to do all things. He alone kept His promise, helped His servant and defeated the groups.",
+      "s": "Sahih Muslim 1218"
+     },
+     {
+      "k": "count",
+      "key": "i",
+      "next": [
+       "Walk {n}: Safa to Marwah",
+       "Walk {n}: Marwah to Safa"
+      ],
+      "done": "Sa'i is done, at Marwah"
+     },
+     {
+      "k": "text",
+      "x": "Men walk fast between the two green lights."
+     }
+    ]
+   },
+   {
+    "name": "Hair",
+    "parts": [
+     {
+      "k": "ticks",
+      "l": [
+       "Men shave the head, or cut the hair short all over",
+       "Women cut a fingertip length from the ends",
+       "Ihram is over, and Umrah is done"
+      ]
+     },
+     {
+      "k": "end",
+      "x": "May Allah accept your Umrah"
+     }
+    ]
+   }
+  ],
+  "note": "Steps follow Sahih Muslim 1218 and the Saudi Hajj ministry guide. Schools differ on small points. Ask your group leader."
+ },
+ "janazah": [
+  {
+   "name": "The prayer",
+   "parts": [
+    {
+     "k": "number",
+     "n": 0,
+     "title": "Before you start",
+     "x": "Stand behind the imam and face the Qibla. Make your intention in your heart. There is no bowing, no sujud and no sitting."
+    },
+    {
+     "k": "number",
+     "n": 1,
+     "title": "First takbir",
+     "x": "Say Allahu Akbar. Read Al-Fatihah quietly. In the Hanafi way, the opening praise (thana) is read here."
+    },
+    {
+     "k": "number",
+     "n": 2,
+     "title": "Second takbir",
+     "x": "Say Allahu Akbar. Read the blessings on the Prophet, peace be upon him, as in your normal prayer."
+    },
+    {
+     "k": "number",
+     "n": 3,
+     "title": "Third takbir",
+     "x": "Say Allahu Akbar. Make dua for the person who died."
+    },
+    {
+     "k": "dua",
+     "id": "411",
+     "over": ""
+    },
+    {
+     "k": "number",
+     "n": 4,
+     "title": "Fourth takbir",
+     "x": "Say Allahu Akbar. Wait a moment, then give salam. Some give it once to the right, some to both sides. Follow the imam."
+    },
+    {
+     "k": "small",
+     "x": "Four takbirs: Sahih al-Bukhari 1245 and Sahih Muslim 951. Schools differ on Al-Fatihah and on one or two salams."
+    }
+   ]
+  },
+  {
+   "name": "Burial",
+   "parts": [
+    {
+     "k": "dua",
+     "id": "407",
+     "over": "While placing in the grave"
+    },
+    {
+     "k": "dua",
+     "id": "403",
+     "over": "After the burial"
+    },
+    {
+     "k": "dua",
+     "id": "413",
+     "over": "When you visit the graveyard"
+    }
+   ]
+  },
+  {
+   "name": "The family",
+   "parts": [
+    {
+     "k": "dua",
+     "id": "408",
+     "over": "What to say to the family"
+    },
+    {
+     "k": "dua",
+     "id": "412",
+     "over": "Dua for the person who died"
+    },
+    {
+     "k": "text",
+     "x": "Cook for the family, visit them, and pay the person's debts first."
+    }
+   ]
+  }
+ ],
+ "kids": {
+  "wudu": [
+   [
+    "Say Bismillah",
+    "Make up your mind to do wudu for Allah.",
+    "Bismillah",
+    "star"
+   ],
+   [
+    "Wash your hands",
+    "3 times, up to the wrists.",
+    "",
+    "drop"
+   ],
+   [
+    "Rinse your mouth",
+    "3 times.",
+    "",
+    "drop"
+   ],
+   [
+    "Rinse your nose",
+    "3 times. Be gentle.",
+    "",
+    "drop"
+   ],
+   [
+    "Wash your face",
+    "3 times, from ear to ear.",
+    "",
+    "drop"
+   ],
+   [
+    "Wash your arms",
+    "3 times, up to and with the elbows. Right arm first.",
+    "",
+    "drop"
+   ],
+   [
+    "Wipe your head and ears",
+    "Once, with wet hands.",
+    "",
+    "drop"
+   ],
+   [
+    "Wash your feet",
+    "3 times, up to and with the ankles. Right foot first.",
+    "",
+    "drop"
+   ]
+  ],
+  "pray": [
+   [
+    "Stand and face the Qibla",
+    "Know in your heart which prayer it is.",
+    "",
+    "compass"
+   ],
+   [
+    "Raise your hands",
+    "Say this once.",
+    "Allahu Akbar",
+    "hands"
+   ],
+   [
+    "Read Al-Fatihah",
+    "Then read a short surah.",
+    "",
+    "book"
+   ],
+   [
+    "Bow down",
+    "Say this 3 times.",
+    "Subhana Rabbiyal-Azeem",
+    "down"
+   ],
+   [
+    "Stand up straight",
+    "Say this once.",
+    "Sami'Allahu liman hamidah. Rabbana wa lakal-hamd",
+    "up"
+   ],
+   [
+    "Go down to sujud",
+    "Say this 3 times.",
+    "Subhana Rabbiyal-A'la",
+    "down"
+   ],
+   [
+    "Sit for a moment",
+    "Say this.",
+    "Rabbighfir li",
+    "clock"
+   ],
+   [
+    "Go down to sujud again",
+    "Say this 3 times.",
+    "Subhana Rabbiyal-A'la",
+    "down"
+   ],
+   [
+    "Stand for the second rak'ah",
+    "Do steps 3 to 8 again.",
+    "",
+    "up"
+   ],
+   [
+    "Sit and read the tashahhud",
+    "Then send blessings on the Prophet, peace be upon him.",
+    "",
+    "hands"
+   ],
+   [
+    "Turn right, then left",
+    "Say this each time.",
+    "Assalamu alaykum wa rahmatullah",
+    "heart"
+   ]
+  ],
+  "duas": [
+   [
+    "Before you eat",
+    "بِسْمِ اللَّهِ",
+    "Bismillah",
+    "In the name of Allah"
+   ],
+   [
+    "After you eat, or sneeze",
+    "الْحَمْدُ لِلَّهِ",
+    "Alhamdulillah",
+    "All praise is for Allah"
+   ],
+   [
+    "When you meet someone",
+    "السَّلَامُ عَلَيْكُمْ",
+    "Assalamu alaykum",
+    "Peace be upon you"
+   ],
+   [
+    "Before you study",
+    "رَّبِّ زِدْنِى عِلْمًا",
+    "Rabbi zidni ilma",
+    "My Lord, increase me in knowledge"
+   ]
+  ],
+  "surahs": [
+   112,
+   113,
+   114,
+   108,
+   103,
+   110,
+   1
+  ]
+ }
+}
